@@ -53,5 +53,16 @@
     "Github": "https://github.com/drahcir8805",
     "Linkedin": "https://www.linkedin.com/in/richard-francis-916587293/",
     "X": ""
+  },
+  {
+    "id": "ashwathram",
+    "name": "Ashwathram Prathap",
+    "url": "https://ashwathram.ca",
+    "tags": ["SWE", "AI"],
+    "Role": "CS + BBA @ Waterloo & Laurier",
+    "Year": "2031",
+    "Github": "https://github.com/ashwathram-prathap",
+    "Linkedin": "https://www.linkedin.com/in/ashwathram-prathap/",
+    "X": "https://x.com/ashwaprathap"
   }
 ]
